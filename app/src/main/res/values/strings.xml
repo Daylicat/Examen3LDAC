@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">Examen3</string>
+    <string name="Bienvenida">Bienvenid@</string>
+    <string name="UserName">Nombre de usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="SinCuenta">¿No tienes cuenta?</string>
+    <string name="registrar">Registrar</string>
+    <string name="Registro">Crea tu cuenta</string>
+    <string name="Usuario">Nombre de usuario</string>
+    <string name="Contraseña">Contraseña</string>
+    <string name="Registrate">Registrarse</string>
 </resources>
